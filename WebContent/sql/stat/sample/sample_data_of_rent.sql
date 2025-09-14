@@ -1,0 +1,35 @@
+insert into book_RENT(serial_no, proc_date, state, user_id)
+	values ('001001002', to_date('15/06/15', 'rr/mm/dd'), 3, 'aibiigae1213');
+insert into book_RENT(serial_no, proc_date, state, user_id)
+        values ('001001002', to_date('15/06/16', 'rr/mm/dd'), 1, 'aibiigae1213');
+insert into book_RENT(serial_no, proc_date, state, user_id)
+        values ('001001002', to_date('15/06/17', 'rr/mm/dd'), 3, 'aibiigae1221');
+insert into book_RENT(serial_no, proc_date, state, user_id)
+        values ('001001002', to_date('15/06/18', 'rr/mm/dd'), 1, 'aibiigae1221');
+insert into book_RENT(serial_no, proc_date, state, user_id)
+        values ('001001002', to_date('15/06/19', 'rr/mm/dd'), 3, 'tksgq825');
+insert into book_RENT(serial_no, proc_date, state, user_id)
+        values ('001001002', to_date('15/06/20', 'rr/mm/dd'), 1, 'tksgq825');
+insert into book_RENT(serial_no, proc_date, state, user_id)
+        values ('001001004', to_date('15/05/16', 'rr/mm/dd'), 3, 'musicovery12');
+insert into book_RENT(serial_no, proc_date, state, user_id)
+        values ('001001004', to_date('15/05/17', 'rr/mm/dd'), 1, 'musicovery12');
+insert into book_RENT(serial_no, proc_date, state, user_id)
+        values ('001001004', to_date('15/06/10', 'rr/mm/dd'), 3, 'mytestid123');
+insert into book_RENT(serial_no, proc_date, state, user_id)
+        values ('001001007', to_date('15/06/02', 'rr/mm/dd'), 3, 'samsosl');
+insert into book_RENT(serial_no, proc_date, state, user_id)
+        values ('001001007', to_date('15/06/03', 'rr/mm/dd'), 1, 'samsosl');
+insert into book_RENT(serial_no, proc_date, state, user_id)
+        values ('001001007', to_date('15/06/04', 'rr/mm/dd'), 3, 'tksgq8252');
+insert into book_RENT(serial_no, proc_date, state, user_id)
+        values ('001001007', to_date('15/06/05', 'rr/mm/dd'), 1, 'tksgq8252');
+insert into book_RENT(serial_no, proc_date, state, user_id)
+        values ('001001015', to_date('15/05/23', 'rr/mm/dd'), 3, 'testimone12');
+insert into book_RENT(serial_no, proc_date, state, user_id)
+        values ('001001015', to_date('15/05/24', 'rr/mm/dd'), 1, 'testimone12');
+insert into book_RENT(serial_no, proc_date, state, user_id)
+        values ('001001016', to_date('15/05/25', 'rr/mm/dd'), 3, 'aibiigae1213');
+insert into book_RENT(serial_no, proc_date, state, user_id)
+        values ('001001016', to_date('15/05/26', 'rr/mm/dd'), 1, 'aibiigae1213');
+

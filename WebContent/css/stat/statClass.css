@@ -1,0 +1,38 @@
+@CHARSET "UTF-8";
+
+
+
+.tabMenu{
+	display:inline-block;
+	font-size:22pt;
+	font-family:"dotum";
+	border:1px solid black;
+	background-color:#C4B68F;
+	padding:3px 10px;
+	margin-right:-3.5px;
+	color:#fff;
+	vertical-align:bottom;
+}
+
+
+.centerPosition{
+	margin:0 auto;
+}
+
+.leftAlignChildren{
+	text-align:left;
+	
+}
+
+.border{
+	border:1px solid black;
+}
+
+.width80{
+	width:80%;
+}
+
+.noListStyleType{
+	list-style-type:none;
+}
+

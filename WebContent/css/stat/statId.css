@@ -1,0 +1,68 @@
+@CHARSET "UTF-8";
+
+#statContentSideMenus{
+	vertical-align:top;
+	border:1px solid black;
+	//display:inline-block;
+	float:left;
+	width:300px;
+	min-height:100px;
+	padding:10px;
+	margin:0px;
+}
+
+#statContent{
+	vertical-align:top;
+	display:inline-block;
+	width:70%;
+	margin-top:10px;
+}
+
+#dateTimeControl{
+	text-align:left;
+	font-size:16pt;
+	font-weight:bold;
+	color:#A0926B;
+}
+
+#ageGroupTabs{
+	width:98.5%;
+	border-bottom:3px solid black;
+	margin-top:20px;
+	text-align:left;
+	padding-left:0.5%;
+}
+
+#chartContainerWrapper{
+	border:1px solid #BDBDBD;
+	border-top-width:0;
+	width:99%;
+}
+
+#rankTab{
+	margin-top:10px;
+	width:99%;
+	border:1px solid black;
+}
+
+#ruleExplain{
+	clear:both;
+	display:inline-block;
+	//float:right;
+	width:350px;
+	min-height:100px;
+	text-align:left;
+	background-color:#F6F6F6;
+	border:1px solid gray;
+	padding:20px;
+	margin-top:60px;
+	margin-bottom:40px;
+}
+
+#bookCategoryMenubar{
+	text-align:left;
+	padding:0;
+	margin:30px 0 40px 0;
+	border:1px solid #EAEAEA;
+	list-style-type:none
+}
